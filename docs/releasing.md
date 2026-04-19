@@ -22,5 +22,5 @@ git push origin 0.1.0
 Consumers can then install:
 
 ```swift
-.package(url: "https://github.com/your-org/EditorLab.git", from: "0.1.0")
+.package(url: "https://github.com/Shubhdeepdsa/EditorLab.git", from: "0.1.0")
 ```

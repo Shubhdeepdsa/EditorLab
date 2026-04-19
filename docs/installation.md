@@ -8,7 +8,7 @@ In Xcode:
 
 1. Open your app project.
 2. Choose `File` -> `Add Package Dependencies...`
-3. Paste the `EditorLab` repository URL
+3. Paste `https://github.com/Shubhdeepdsa/EditorLab`
 4. Choose a version rule
 5. Add the `EditorLab` product to your app target
 
@@ -26,7 +26,7 @@ If you have `EditorLab` on disk:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/your-org/EditorLab.git", from: "0.1.0")
+    .package(url: "https://github.com/Shubhdeepdsa/EditorLab.git", from: "0.1.0")
 ]
 ```
 
